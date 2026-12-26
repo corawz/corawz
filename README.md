@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://arch.corazon.cat">
-    <img src="./assets/banner.svg" alt="Cora · AI-Native Product Builder & Agent Systems" width="100%" />
+    <img src="./assets/banner.png" alt="Cora · AI-Native Product Builder & Agent Systems" width="100%" />
   </a>
 </p>
 
