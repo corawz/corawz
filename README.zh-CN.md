@@ -20,14 +20,6 @@
 
 ---
 
-### 关于我与研究方向
-
-我是一名 **AI 原生产品设计师与研究工程师**，习惯从真实人类痛点出发，主导需求洞察、架构取舍、多 AI 协作开发与质量验证，把研究构想落地为可运行、可复现的真实实验平台。
-
-- **核心关注方向**：人机协同共创与人在回路控制 · 多智能体系统与可验证责任治理 · 上下文预算制长期记忆 · 智能体可靠性、安全与评测 · 交互式仿真实验台 · 具身传感系统。
-
----
-
 ### 开源社区贡献
 
 | 开源项目 | 规模与语言 | 贡献记录 | 核心交付方向 |
@@ -38,6 +30,14 @@
 | **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk)** | 官方 MCP SDK · Rust | [![已合并 PR](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20repo%3Amodelcontextprotocol%2Frust-sdk&label=%E5%B7%B2%E5%90%88%E5%B9%B6%20PR&style=flat-square&color=ff8fab&labelColor=fbd3de)](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+repo%3Amodelcontextprotocol%2Frust-sdk)（`#1705`） | 修复 `tools/call` 与 skills 处理器中的资源未找到错误映射 |
 
 > [在 GitHub 直接查看全部外部已合并 PR →](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+-user%3Acorawz)
+
+---
+
+### 关于我与研究方向
+
+我是一名 **AI 原生产品设计师与研究工程师**，习惯从真实人类痛点出发，主导需求洞察、架构取舍、多 AI 协作开发与质量验证，把研究构想落地为可运行、可复现的真实实验平台。
+
+- **核心关注方向**：人机协同共创与人在回路控制 · 多智能体系统与可验证责任治理 · 上下文预算制长期记忆 · 智能体可靠性、安全与评测 · 交互式仿真实验台 · 具身传感系统。
 
 ---
 

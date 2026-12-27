@@ -20,14 +20,6 @@
 
 ---
 
-### About & Research Interests
-
-I am an **AI-native product designer and research engineer** who starts from real human needs: leading user insight, architectural trade-offs, multi-AI development orchestration, and QA verification to turn research ideas into runnable, verifiable experimental platforms.
-
-- **Focus areas**: Human-AI co-creation & human-in-the-loop control · Multi-agent systems & verifiable accountability · Context-budgeted long-term memory · Agent reliability, safety & evaluation · Interactive simulation testbeds · Embodied sensing.
-
----
-
 ### Open-Source Contributions
 
 | Project | Scale | Contributions | Key Shipped Improvements |
@@ -38,6 +30,14 @@ I am an **AI-native product designer and research engineer** who starts from rea
 | **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk)** | Official MCP · Rust | [![merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20repo%3Amodelcontextprotocol%2Frust-sdk&label=merged%20PRs&style=flat-square&color=ff8fab&labelColor=fbd3de)](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+repo%3Amodelcontextprotocol%2Frust-sdk) (`#1705`) | Server error remapping in `tools/call` and skills handlers |
 
 > [Verify every merged external PR directly on GitHub →](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+-user%3Acorawz)
+
+---
+
+### About & Research Interests
+
+I am an **AI-native product designer and research engineer** who starts from real human needs: leading user insight, architectural trade-offs, multi-AI development orchestration, and QA verification to turn research ideas into runnable, verifiable experimental platforms.
+
+- **Focus areas**: Human-AI co-creation & human-in-the-loop control · Multi-agent systems & verifiable accountability · Context-budgeted long-term memory · Agent reliability, safety & evaluation · Interactive simulation testbeds · Embodied sensing.
 
 ---
 
