@@ -46,6 +46,9 @@
 #### 1. [Arch Agent Studio](https://github.com/corawz/arch-agent-studio) &nbsp;·&nbsp; [在线演示](https://arch.corazon.cat)
 > **平面自动成房 × 拖拽自动生成代码：让人与 AI 自由接力的三维建筑共创平台。**
 
+<a href="https://arch.corazon.cat"><img src="./assets/arch-agent-studio.gif" alt="Arch Agent Studio：素模水彩晕染显影成完整建筑" width="480" /></a>
+
+
 - **一次开发，持续增值**：无论是人类在画布手绘还是任意支持 MCP 的 AI 生成的结构化平面图，都能实时变成可交互、可校验、可导出的 3D 建筑，不绑定单一模型厂商，随底层大模型进步自然增值。
 - **拖拽即代码，告别反复改提示词**：无需重型 CAD 门槛，也不用跟 AI 靠文字反复斗嘴；用户直接拖拽房间、微调门窗，可视化改动实时回写为可复现代码交给 AI 继续推进。
 - **可控机制与实证**：清晰划分「AI 提出方案、确定性几何规则校验（10 个 MCP 工具、10 条几何约束）、人类掌握最终决策权」。真实回放中 AI 扩建房间导致 15㎡ 面积重叠后，系统当场定量报错并由智能体在下一步自主修复。已上线 [arch.corazon.cat](https://arch.corazon.cat)，通过 **516 项自动化测试**，支持实时日照阴影可视化、2D SVG 蓝图与标准 3D glTF 2.0 导出。
