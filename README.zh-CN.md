@@ -48,6 +48,8 @@
 
 <a href="https://arch.corazon.cat"><img src="./assets/arch-agent-studio.gif" alt="Arch Agent Studio：素模水彩晕染显影成完整建筑" width="480" /></a>
 
+<a href="https://arch.corazon.cat"><img src="./assets/arch-split-zh.png" alt="Arch Agent Studio 分屏：改 2D 平面图，3D 房子实时跟着变并校验" width="100%" /></a>
+
 
 - **一次开发，持续增值**：无论是人类在画布手绘还是任意支持 MCP 的 AI 生成的结构化平面图，都能实时变成可交互、可校验、可导出的 3D 建筑，不绑定单一模型厂商，随底层大模型进步自然增值。
 - **拖拽即代码，告别反复改提示词**：无需重型 CAD 门槛，也不用跟 AI 靠文字反复斗嘴；用户直接拖拽房间、微调门窗，可视化改动实时回写为可复现代码交给 AI 继续推进。
