@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <strong>English</strong>
+  &nbsp;·&nbsp;
+  <a href="./README.zh-CN.md"><strong>中文</strong></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://arch.corazon.cat"><strong>Live Demo</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/corawz"><strong>LinkedIn</strong></a>
