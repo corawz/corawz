@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="mailto:corawz1115@gmail.com"><strong>Email</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+-user%3Acorawz"><strong>38 Merged External PRs</strong></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+-user%3Acorawz"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20-user%3Acorawz&label=merged%20external%20PRs&style=flat-square&color=ff9eb5" alt="merged external PRs" align="absmiddle" /></a>
 </p>
 
 ---
@@ -25,6 +25,19 @@
 I am an **AI-native product designer and research engineer** who starts from real human needs: leading user insight, architectural trade-offs, multi-AI development orchestration, and QA verification to turn research ideas into runnable, verifiable experimental platforms.
 
 - **Focus areas**: Human-AI co-creation & human-in-the-loop control · Multi-agent systems & verifiable accountability · Context-budgeted long-term memory · Agent reliability, safety & evaluation · Interactive simulation testbeds · Embodied sensing.
+
+---
+
+### Open-Source Contributions
+
+| Project | Scale | Contributions | Key Shipped Improvements |
+| :--- | :--- | :--- | :--- |
+| **[chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)** | ![stars](https://img.shields.io/github/stars/chenhg5/cc-connect?style=flat-square&label=stars&color=ff9eb5) · Go | [![merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20repo%3Achenhg5%2Fcc-connect&label=merged%20PRs&style=flat-square&color=ff9eb5)](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+repo%3Achenhg5%2Fcc-connect) *(Top-4 recent)* | Session-scoped model/reasoning isolation, cross-session routing, OpenCode rollback/retry, delivery-aware hooks, Windows daemon persistence |
+| **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** | ![stars](https://img.shields.io/github/stars/Mintplex-Labs/anything-llm?style=flat-square&label=stars&color=ff9eb5) · JS/Node | [![merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20repo%3AMintplex-Labs%2Fanything-llm&label=merged%20PRs&style=flat-square&color=ff9eb5)](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+repo%3AMintplex-Labs%2Fanything-llm) *(#11 contributor)* | Workspace memory reranking, thread-attachment ingestion (Telegram & API), shared Obsidian tokenization, non-streaming fallback, Outlook & Groq fixes |
+| **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** | ![stars](https://img.shields.io/github/stars/zhayujie/CowAgent?style=flat-square&label=stars&color=ff9eb5) · Python | [![merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20repo%3Azhayujie%2FCowAgent&label=merged%20PRs&style=flat-square&color=ff9eb5)](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+repo%3Azhayujie%2FCowAgent) | Skill frontmatter parser & WeCom file-cache reliability |
+| **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk)** | Official MCP · Rust | [![merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Acorawz%20is%3Amerged%20repo%3Amodelcontextprotocol%2Frust-sdk&label=merged%20PRs&style=flat-square&color=ff9eb5)](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+repo%3Amodelcontextprotocol%2Frust-sdk) (`#1705`) | Server error remapping in `tools/call` and skills handlers |
+
+> [Verify every merged external PR directly on GitHub →](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+-user%3Acorawz)
 
 ---
 
@@ -44,17 +57,17 @@ I am an **AI-native product designer and research engineer** who starts from rea
 - **Design**: Context-budgeted Python memory engine with a compact boot index (200-char cap per entry), provenance tags separating user statements, rules, and commitments, staged curation (`inbox → review → promote`), and on-demand hybrid lexical/vector retrieval.
 - **Proof**: Migrated 143 legacy records, cut boot index size by **47%** (115 → 61 lines) across 390+ active and 140+ archived records in daily multi-host production use.
 
-#### 3. [Ringringring](https://github.com/corawz/ringringring) (`63 stars`) & Embodied Sensing
+#### 3. [Ringringring](https://github.com/corawz/ringringring) (![stars](https://img.shields.io/github/stars/corawz/ringringring?style=flat-square&label=stars&color=ff9eb5)) & Embodied Sensing
 > **Proactive voice calls freeing users from watching long runs, paired with closed-loop physical sensing.**
 
-- **Voice supervision**: Lets Claude, Codex, and Gemini place native iOS phone calls via free SIP/Linphone when long tasks finish or stall, requiring no custom iOS app, Apple developer account, or Mac (plus [ringbot](https://github.com/corawz/ringbot) for WeChat voice-audit loops). Reached **63 GitHub stars** and organic community traction (1,115 likes / 943 saves).
+- **Voice supervision**: Lets Claude, Codex, and Gemini place native iOS phone calls via free SIP/Linphone when long tasks finish or stall, requiring no custom iOS app, Apple developer account, or Mac (plus [ringbot](https://github.com/corawz/ringbot) for WeChat voice-audit loops). Spread through organic community sharing: a single Xiaohongshu post reached **1,142 likes / 965 saves** (one post, not a total across posts).
 - **Physical-world sensing**: Deployed a closed-loop smart-bed sensing and temperature/airflow control system used continuously for **nine months** by an external user; reverse-engineered undocumented BLE GATT protocols into a cloud-free local relay and built a per-turn Python time-decayed state hook.
 
 #### 4. [Claude Channel Guard](https://github.com/corawz/claude-channel-guard) & Agent Reliability Research
 > **Catching silent LLM degradation and drift before it quietly ruins real work.**
 
 - **Empirical reliability studies**: Diagnosed silent model downgrading via usage telemetry, same-account before/after control, and cross-account replication (no recurrence over 22 days); traced spurious chat-export text to an exporter bug.
-- **Safety tooling**: Built a five-class agent failure taxonomy with transcript auditing, open-sourced [claude-channel-guard](https://github.com/corawz/claude-channel-guard) (`3 stars`) to block forged internal-loop messages and gate uncertain memory writes, and published [codex-session-merge-fix](https://github.com/corawz/codex-session-merge-fix) (`6 stars`).
+- **Safety tooling**: Built a five-class agent failure taxonomy with transcript auditing, open-sourced [claude-channel-guard](https://github.com/corawz/claude-channel-guard) (![stars](https://img.shields.io/github/stars/corawz/claude-channel-guard?style=flat-square&label=stars&color=ff9eb5)) to block forged internal-loop messages and gate uncertain memory writes, and published [codex-session-merge-fix](https://github.com/corawz/codex-session-merge-fix) (![stars](https://img.shields.io/github/stars/corawz/codex-session-merge-fix?style=flat-square&label=stars&color=ff9eb5)).
 
 #### 5. Governance, Multi-Agent Ops & Original Concepts
 - **Verifiable Agent Accountability**: Proposed an open extension to the **Linux Foundation ANS Trust Index** ([agentnameservice/trust-index-spec#10](https://github.com/agentnameservice/trust-index-spec/issues/10)) balancing small-site reporting rights via third-party verifiable cryptographic evidence, operator appeals, and agent-scoped sanctions; actively discussing standards with GoDaddy engineers.
@@ -63,23 +76,12 @@ I am an **AI-native product designer and research engineer** who starts from rea
 
 ---
 
-### Open-Source Contributions (`38 Merged External PRs`)
-
-| Project | Scale | Contributions | Key Shipped Improvements |
-| :--- | :--- | :--- | :--- |
-| **[chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)** | `18k+ stars` · Go | **25 merged PRs** *(Top-4 recent)* | Session-scoped model/reasoning isolation, cross-session routing, OpenCode rollback/retry, delivery-aware hooks, Windows daemon persistence |
-| **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** | `69k+ stars` · JS/Node | **10 merged PRs** *(#11 contributor)* | Workspace memory reranking, thread-attachment ingestion (Telegram & API), shared Obsidian tokenization, non-streaming fallback, Outlook & Groq fixes |
-| **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** | `48k+ stars` · Python | **2 merged PRs** | Skill frontmatter parser & WeCom file-cache reliability |
-| **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk)** | Official MCP · Rust | **1 merged PR** (`#1705`) | Server error remapping in `tools/call` and skills handlers |
-
-> [Verify all 38 merged external PRs directly on GitHub →](https://github.com/pulls?q=is%3Apr+author%3Acorawz+is%3Amerged+-user%3Acorawz)
-
 <details>
 <summary><strong>More Open-Source Projects & MCP Servers</strong></summary>
 
-- **[win-wechat-summary](https://github.com/corawz/win-wechat-summary)** (`27 stars`) — Privacy-preserving Python multi-provider LLM pipeline summarizing local WeChat SQLite histories with map-reduce chunking and Windows DPAPI encryption.
-- **[telegram-sticker-mcp](https://github.com/corawz/telegram-sticker-mcp)** (`5 stars`) — Standalone MCP server letting AI agents inspect Telegram stickers visually instead of guessing from emojis.
-- **[yunxi-tts-mcp](https://github.com/corawz/yunxi-tts-mcp)** (`3 stars`) — Lightweight MCP server for natural Chinese voice synthesis via edge-tts.
+- **[win-wechat-summary](https://github.com/corawz/win-wechat-summary)** (![stars](https://img.shields.io/github/stars/corawz/win-wechat-summary?style=flat-square&label=stars&color=ff9eb5)) — Privacy-preserving Python multi-provider LLM pipeline summarizing local WeChat SQLite histories with map-reduce chunking and Windows DPAPI encryption.
+- **[telegram-sticker-mcp](https://github.com/corawz/telegram-sticker-mcp)** (![stars](https://img.shields.io/github/stars/corawz/telegram-sticker-mcp?style=flat-square&label=stars&color=ff9eb5)) — Standalone MCP server letting AI agents inspect Telegram stickers visually instead of guessing from emojis.
+- **[yunxi-tts-mcp](https://github.com/corawz/yunxi-tts-mcp)** (![stars](https://img.shields.io/github/stars/corawz/yunxi-tts-mcp?style=flat-square&label=stars&color=ff9eb5)) — Lightweight MCP server for natural Chinese voice synthesis via edge-tts.
 - **[resume-builder](https://github.com/corawz/resume-builder)** — Structured multi-provider JD-matching and self-hostable resume studio (Vue 3, React Native, Express/MongoDB).
 - **[NovelWriter](https://github.com/corawz/NovelWriter)** (`v1.3.2`) — Offline-first React Native AI writing studio with streaming OpenAI-compatible gateway, branching chats, and isolated auto-backup recovery.
 
