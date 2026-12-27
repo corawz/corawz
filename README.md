@@ -60,7 +60,7 @@ I am an **AI-native product designer and research engineer** who starts from rea
 #### 3. [Ringringring](https://github.com/corawz/ringringring) (![stars](https://img.shields.io/github/stars/corawz/ringringring?style=flat-square&label=stars&color=ff9eb5)) & Embodied Sensing
 > **Proactive voice calls freeing users from watching long runs, paired with closed-loop physical sensing.**
 
-- **Voice supervision**: Lets Claude, Codex, and Gemini place native iOS phone calls via free SIP/Linphone when long tasks finish or stall, requiring no custom iOS app, Apple developer account, or Mac (plus [ringbot](https://github.com/corawz/ringbot) for WeChat voice-audit loops). Spread through organic community sharing: a single Xiaohongshu post reached **1,142 likes / 965 saves** (one post, not a total across posts).
+- **Voice supervision**: Lets Claude, Codex, and Gemini place native iOS phone calls via free SIP/Linphone when long tasks finish or stall, requiring no custom iOS app, Apple developer account, or Mac (plus [ringbot](https://github.com/corawz/ringbot) for WeChat voice-audit loops). Spread through organic community sharing: a single Xiaohongshu post reached **1,142 likes / 965 saves**.
 - **Physical-world sensing**: Deployed a closed-loop smart-bed sensing and temperature/airflow control system used continuously for **nine months** by an external user; reverse-engineered undocumented BLE GATT protocols into a cloud-free local relay and built a per-turn Python time-decayed state hook.
 
 #### 4. [Claude Channel Guard](https://github.com/corawz/claude-channel-guard) & Agent Reliability Research

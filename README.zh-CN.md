@@ -60,7 +60,7 @@
 #### 3. [Ringringring](https://github.com/corawz/ringringring)（![stars](https://img.shields.io/github/stars/corawz/ringringring?style=flat-square&label=stars&color=ff9eb5)）与具身传感部署
 > **零成本让 AI 主动给你打电话汇报进度，配合物理世界闭环传感实践。**
 
-- **主动语音监督**：让 Claude、Codex 与 Gemini 在长任务完成或卡住时，通过免费 SIP/Linphone 直接拨打原生 iOS 电话（无需 Mac、无需苹果开发者账号、无需另写手机 App），并配套微信语音审核闭环工具 [ringbot](https://github.com/corawz/ringbot)。靠真实社区自然传播，单篇小红书帖子获 **1,142 赞 / 965 收藏**（单帖数据，非多帖合计）。
+- **主动语音监督**：让 Claude、Codex 与 Gemini 在长任务完成或卡住时，通过免费 SIP/Linphone 直接拨打原生 iOS 电话（无需 Mac、无需苹果开发者账号、无需另写手机 App），并配套微信语音审核闭环工具 [ringbot](https://github.com/corawz/ringbot)。靠真实社区自然传播，单篇小红书帖子获 **1,142 赞 / 965 收藏**。
 - **物理世界闭环部署**：部署一套闭环智能床传感与温风控制系统并由外部真实用户连续使用 **9 个月**；逆向未公开 BLE GATT 协议实现脱云本地中继，并构建按轮次时间衰减的 Python 状态建模钩子。
 
 #### 4. [Claude Channel Guard](https://github.com/corawz/claude-channel-guard) 与智能体可靠性研究
